@@ -4,4 +4,6 @@
 
 ## [3. ETL generado en DataPrep:](https://github.com/Zorch34/lab3/wiki/3.-ETL-Generado:)
 
+## [5. Sentencias SQL:](https://github.com/Zorch34/lab3/wiki/5.-SQL:)
+
 ## [6. Respuestas a las preguntas planteadas:](https://github.com/Zorch34/lab3/wiki/6.-Respuestas:)
