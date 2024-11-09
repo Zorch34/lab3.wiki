@@ -1,4 +1,6 @@
 
 
-## [2. Descripción del paso a paso del proceso ETL final:](https://github.com/Zorch34/lab3/wiki/1.-Proceso-ETL:)
+## [2. Descripción del paso a paso del proceso ETL final:](https://github.com/Zorch34/lab3/wiki/2.-Proceso-ETL:)
 
+
+## [6. Respuestas a las preguntas planteadas:](https://github.com/Zorch34/lab3/wiki/6.-Respuestas:)
